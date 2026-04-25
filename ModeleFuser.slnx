@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Bibliotheque_Fuser/Bibliotheque_Fuser.csproj" />
+  <Project Path="ModeleFuser/ModeleFuser.csproj" />
+</Solution>
